@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restaurante Caipirado | Mogi das Cruzes - SP</title>
+<meta name="description" content="Restaurante Caipirado em Mogi das Cruzes – SP. Culinária brasileira com inspiração mineira e comida de fazenda.">
+<meta name="keywords" content="restaurante em Mogi das Cruzes, comida mineira, comida brasileira, comida de fazenda, Restaurante Caipirado">
+<meta name="theme-color" content="#7b1e16">
+<style>
+:root{--red:#7b1e16;--red2:#a73525;--gold:#d7a33d;--brown:#3b2418;--beige:#f5ead7;--cream:#fffaf2;--ink:#2c211a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cream);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}
+nav{position:fixed;z-index:10;top:0;left:0;right:0;background:rgba(59,36,24,.94);backdrop-filter:blur(10px);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:14px 6%;box-shadow:0 3px 20px #0002}.brand{font-weight:900;letter-spacing:.5px;font-family:Georgia,serif;font-size:1.25rem}.brand span{color:var(--gold)}nav .links{display:flex;gap:22px;font-size:.93rem}nav .links a:hover{color:var(--gold)}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:120px 6% 70px;background:linear-gradient(90deg,#2a140de8,#2a140d55),url('https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-box{max-width:850px;color:#fff}.eyebrow{text-transform:uppercase;letter-spacing:3px;color:#f2c65c;font-weight:800}.hero h1{font:900 clamp(3rem,8vw,6.5rem)/.95 Georgia,serif;margin:12px 0}.hero p{font-size:clamp(1.05rem,2vw,1.35rem);max-width:680px;margin:22px auto 32px}.btn{display:inline-block;background:var(--gold);color:#2d1a12;font-weight:900;padding:13px 22px;border-radius:999px;box-shadow:0 8px 25px #0004;transition:.25s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+section{padding:85px 6%;max-width:1250px;margin:auto}.section-head{max-width:720px;margin-bottom:35px}.section-head h2{font:900 clamp(2rem,4vw,3.3rem)/1.05 Georgia,serif;color:var(--red);margin:8px 0 12px}.section-head p{margin:0;color:#654f42}.story{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.story img{width:100%;height:520px;object-fit:cover;border-radius:24px;box-shadow:0 20px 45px #3b241822}.story-copy{font-size:1.06rem}.badge{display:inline-block;background:#f1d9a2;color:var(--brown);font-weight:800;padding:7px 12px;border-radius:30px}
+.gallery{background:var(--beige);max-width:none}.gallery-inner{max-width:1250px;margin:auto}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.grid figure{margin:0;overflow:hidden;border-radius:18px;min-height:230px;background:#ddd}.grid img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}.grid figure:hover img{transform:scale(1.05)}
+.menu{background:#fff}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.menu-card{border:1px solid #ead9c0;border-radius:18px;padding:24px;background:#fffaf4}.menu-card h3{margin-top:0;color:var(--red);font:800 1.45rem Georgia,serif}.dish{display:flex;justify-content:space-between;gap:18px;border-top:1px dashed #d7c1a6;padding:14px 0}.dish:first-of-type{border-top:0}.dish strong{display:block}.dish small{color:#776357}.price{white-space:nowrap;font-weight:900;color:var(--red)}.notice{background:#f7ead4;border-left:4px solid var(--gold);padding:12px 15px;border-radius:8px;margin-top:20px}
+.contact{background:var(--brown);color:#fff;max-width:none}.contact-inner{max-width:1250px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact h2{color:#f3c75e}.contact a:hover{color:#f3c75e}.map{min-height:330px;border:0;border-radius:18px;width:100%}.info{display:grid;gap:14px}.info div{padding:16px;border:1px solid #ffffff25;border-radius:14px;background:#ffffff0b}
+footer{background:#24150f;color:#cdbeb2;text-align:center;padding:28px 6%;font-size:.9rem}.social{font-weight:800;color:#f3c75e}
+.whatsapp{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-size:27px;box-shadow:0 8px 25px #0004;transition:.2s}.whatsapp:hover{transform:scale(1.07)}
+.reveal{animation:up .7s ease both}@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@media(max-width:850px){nav{padding:12px 5%}nav .links{display:none}.story,.contact-inner{grid-template-columns:1fr}.story img{height:360px}.grid{grid-template-columns:repeat(2,1fr)}.menu-grid{grid-template-columns:1fr}section{padding:65px 5%}.hero{min-height:85vh}}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr}.grid figure{min-height:160px}.hero h1{font-size:3.4rem}}
+</style>
+</head>
+<body>
+<nav>
+<a class="brand" href="#">Restaurante <span>Caipirado</span></a>
+<div class="links"><a href="#historia">Nossa História</a><a href="#galeria">Galeria</a><a href="#cardapio">Cardápio</a><a href="#contato">Contato</a></div>
+</nav>
+
+<header class="hero">
+<div class="hero-box reveal">
+<div class="eyebrow">Mogi das Cruzes · SP</div>
+<h1>Restaurante Caipirado</h1>
+<p>Sabores do Brasil com aquele toque de comida de fazenda que reúne tradição, aconchego e bons momentos à mesa.</p>
+<a class="btn" href="#historia">Conheça nosso restaurante</a>
+</div>
+</header>
+
+<section id="historia">
+<div class="story">
+<div class="story-copy">
+<span class="badge">Nossa História</span>
+<div class="section-head"><h2>Comida brasileira feita para se sentir em casa.</h2></div>
+<p>O Restaurante Caipirado celebra a culinária brasileira em uma experiência inspirada no jeito simples e acolhedor da comida de fazenda, com referências aos sabores de Minas Gerais.</p>
+<p>A proposta é valorizar pratos que remetem à mesa farta, ao tempero brasileiro e ao prazer de compartilhar uma boa refeição.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=85" alt="Comida brasileira servida à mesa">
+</div>
+</section>
+
+<section id="galeria" class="gallery">
+<div class="gallery-inner">
+<div class="section-head"><span class="badge">Galeria</span><h2>Um pouco do que espera por você.</h2><p>Imagens ilustrativas da experiência gastronômica. Substitua pelos registros oficiais do restaurante no bloco de imagens.</p></div>
+<div class="grid">
+<figure><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80" alt="Mesa com comida brasileira"></figure>
+<figure><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80" alt="Carne assada"></figure>
+<figure><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Salada fresca"></figure>
+<figure><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Sobremesa"></figure>
+</div>
+</div>
+</section>
+
+<section id="cardapio" class="menu">
+<div class="section-head"><span class="badge">Cardápio</span><h2>Sabores que pedem repeteco.</h2><p>Área preparada para cadastro de pratos, descrições e preços. Nenhum preço foi inventado.</p></div>
+<div class="menu-grid">
+<article class="menu-card"><h3>Buffet</h3><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div></article>
+<article class="menu-card"><h3>Carnes</h3><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div></article>
+<article class="menu-card"><h3>Sobremesas</h3><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div><div class="dish"><div><strong>Prato</strong><small>Descrição do prato</small></div><span class="price">R$ —</span></div></article>
+</div>
+<div class="notice">Os campos acima são modelos de cadastro. Preços, pratos e horários devem ser preenchidos com as informações oficiais do restaurante.</div>
+</section>
+
+<section id="contato" class="contact">
+<div class="contact-inner">
+<div>
+<div class="section-head"><span class="badge">Contato</span><h2>Venha conhecer o Caipirado.</h2></div>
+<div class="info">
+<div><strong>Telefone</strong><br><a href="tel:+551147393856">(11) 4739-3856</a></div>
+<div><strong>Instagram</strong><br><a class="social" href="https://instagram.com/restaurantecaipirado" target="_blank" rel="noopener">@restaurantecaipirado</a></div>
+<div><strong>WhatsApp</strong><br><a href="https://wa.me/551147393856" target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div>
+<div><strong>Localização</strong><br>Mogi das Cruzes – SP</div>
+<div><strong>Funcionamento</strong><br>Horários não informados. Adicione os horários oficiais nesta área.</div>
+</div>
+</div>
+<div>
+<iframe class="map" title="Mapa de Mogi das Cruzes" src="https://www.google.com/maps?q=Mogi%20das%20Cruzes%20SP&output=embed" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<footer>© <span id="year"></span> Restaurante Caipirado · Mogi das Cruzes – SP · <a href="https://instagram.com/restaurantecaipirado" class="social" target="_blank" rel="noopener">@restaurantecaipirado</a></footer>
+<a class="whatsapp" href="https://wa.me/551147393856" target="_blank" rel="noopener" aria-label="WhatsApp">◔</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
